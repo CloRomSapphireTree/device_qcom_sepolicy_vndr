@@ -32,3 +32,4 @@ binder_call(vendor_hal_alarm_qti_server, vendor_hal_alarm_qti_client)
 add_hwservice(vendor_hal_alarm_qti_server, vendor_hal_alarm_qti_hwservice)
 
 allow vendor_hal_alarm_qti_client vendor_hal_alarm_qti_hwservice:hwservice_manager find;
+allow vendor_hal_alarm_qti_client vendor_hal_alarmaidl_service:service_manager find;

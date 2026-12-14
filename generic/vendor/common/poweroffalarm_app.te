@@ -49,3 +49,5 @@ allow vendor_poweroffalarm_app mediaserver_service:service_manager find;
 get_prop(vendor_poweroffalarm_app, vendor_alarm_boot_prop);
 
 #get_prop(vendor_poweroffalarm_app, vendor_iop_prop)
+
+allow vendor_poweroffalarm_app vendor_hal_alarmaidl_service:service_manager find;

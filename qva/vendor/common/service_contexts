@@ -80,3 +80,6 @@ vendor.qti.gnss.ILocAidlGnss/default                   u:object_r:hal_gnss_servi
 vendor.qti.qhcp.IQHDC/default                          u:object_r:vendor_hal_qms_service:s0
 vendor.qti.hardware.qspa.IQspa/default                u:object_r:vendor_hal_qspa_service:s0
 
+
+vendor.qti.hardware.servicetrackeraidl.IServicetracker/default           u:object_r:vendor_hal_servicetrackeraidl_service:s0
+vendor.qti.hardware.alarm.IAlarm/default                             u:object_r:vendor_hal_alarmaidl_service:s0

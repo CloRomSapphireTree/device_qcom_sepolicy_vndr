@@ -40,3 +40,5 @@ allow vendor_hal_srvctracker_client vendor_hal_srvctracker_hwservice:hwservice_m
 allow vendor_hal_srvctracker hwservicemanager:binder call;
 
 get_prop(vendor_hal_srvctracker_default, hwservicemanager_prop)
+
+hal_attribute_service(vendor_hal_srvctracker, vendor_hal_servicetrackeraidl_service)

@@ -71,3 +71,6 @@ type vendor_hal_dataconnection_service,  hal_service_type, protected_service, se
 type vendor_hal_qms_service,             hal_service_type, protected_service, service_manager_type;
 type vendor_hal_bttpi_service,           hal_service_type, protected_service, service_manager_type;
 type vendor_hal_qspa_service,            hal_service_type, protected_service, service_manager_type;
+
+type vendor_hal_servicetrackeraidl_service,   hal_service_type,protected_service,service_manager_type;
+type vendor_hal_alarmaidl_service, service_manager_type, hal_service_type;
